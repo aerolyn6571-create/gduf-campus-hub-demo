@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "gduf-main",
+      "name": "广东金融学院官网（候选入口）",
+      "url": "https://www.gduf.edu.cn/",
+      "department": "待核验",
+      "category": "通知公告",
+      "status": "unavailable",
+      "last_checked": "2026-10-25T12:39:45.184236+00:00",
+      "reason": "此前运行环境请求官网时遇到代理错误；该结果不代表学校网站宕机",
+      "discovered_sections": [],
+      "file_types": [],
+      "automation": "保持禁用：需在可访问环境中重新核验",
+      "enabled": false,
+      "terms_reviewed": false,
+      "item_selector": "",
+      "content_selector": ""
+    },
+    {
+      "id": "gduf-jwczy-notices",
+      "name": "广东金融学院教务处重要通知",
+      "url": "https://jwczy.gduf.edu.cn/xwgg/zytz.htm",
+      "department": "教务处",
+      "category": "通知公告",
+      "status": "unverified",
+      "last_checked": "2026-10-25T13:33:00+00:00",
+      "reason": "用户本地实测栏目页 HTTP 200，找到 15 个文章链接，正文选择器 #vsb_content 匹配到 2164 字符；robots.txt 返回 404。官方归属与使用条款仍需人工复核。",
+      "discovered_sections": ["重要通知"],
+      "discovered_links": [
+        {
+          "title": "重要通知",
+          "url": "https://jwczy.gduf.edu.cn/xwgg/zytz.htm"
+        }
+      ],
+      "file_types": [],
+      "automation": "可进行小范围预览采集；记录均标记待核验且不下载附件。正式自动采集须人工核对栏目归属与使用条款后启用。",
+      "enabled": false,
+      "terms_reviewed": false,
+      "item_selector": ".ss a[href*='/info/']",
+      "content_selector": "#vsb_content"
+    }
+  ]
+}
