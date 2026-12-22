@@ -606,9 +606,9 @@ function App() {
                       <span className="dot" /> {study.length ? '广东金融学院 · 学生自建指南' : '广金学生信息入口 · 独立学生项目'}
                     </span>
                     <h1>
-                      在广金，
+                      校园信息，
                       <br />
-                      你想<span className="accent">查什么？</span>
+                      从这里<span className="accent">找到答案。</span>
                     </h1>
                     <p>
                       {study.length
